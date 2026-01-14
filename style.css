@@ -1,0 +1,97 @@
+body {
+  background: linear-gradient(to right, #03bb85, #93E9BE); /* Do laranja claro para o laranja escuro */
+  display: flex;
+  flex-direction: column; /* Empilha as divs uma debaixo da outra */
+  justify-content: flex-start; 
+  align-items: center;  
+  height: 100vh; /* Faz o container ocupar 100% da altura da tela */
+}
+
+
+#cento {
+
+    background-color: #98ff96;  
+    width: 400px;
+    height: 140px;
+    text-align: center;
+    padding: 15px; 
+    border-radius: 16px; 
+    margin-top: 100px; 
+    margin-bottom: 70px; 
+}
+
+#conte {
+
+    margin: 40px;
+
+
+
+    }
+
+label {
+
+    font-size: 23px; 
+    font-weight: bold; 
+    color: #2c3e50;
+}
+
+input {
+
+    padding: 9px;
+    width: 254px ;
+    border: none;
+    border-radius: 3px;
+
+ 
+}
+
+button {
+
+  padding: 9px; 
+  background-color: #72c5ac; 
+  cursor: pointer; 
+   border-radius: 3px;
+   border: none; 
+   
+
+ 
+
+
+}
+
+button:hover {
+    background-color:#8decbd ; 
+    
+
+    
+    
+
+}
+
+
+#resul {
+
+  width: 350px;
+  height: 250px; 
+  background-image: linear-gradient(rgba(21, 199, 184, 0.5), rgba(61, 211, 198, 0.5)), 
+    url('foto.png'); 
+  background-size: cover; /* Faz a imagem cobrir toda a div */
+  background-position: center; /* Centraliza a imagem */
+
+  border-radius: 70px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+
+  
+}
+
+
+#temp1, #temp2, #temp {
+
+    color: #033d4e;
+    margin-top: 30px; 
+    text-align: center;
+} 
